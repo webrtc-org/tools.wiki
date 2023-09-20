@@ -1,3 +1,5 @@
 Welcome to the tools wiki!
 
 https://gist.github.com/gilbertalgordo
+
+[![PSScriptAnalyzer](https://github.com/webrtc-org/tools/actions/workflows/powershell.yml/badge.svg?branch=main)](https://github.com/webrtc-org/tools/actions/workflows/powershell.yml)
